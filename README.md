@@ -18,7 +18,7 @@
 </p> 
 <p align="center"> 
 
- ੭﹕﹒𝗺a𝙩t𝕖o   、𝗺a𝙩t   　　 5𝘁ee𝘯       ͜͜ ˚
+ ੭﹕﹒𝗺a𝙩t𝕖o   、𝗺a𝙩t   　　 i𝙢 5𝘁ee𝘯       ͜͜ ˚
  
  𝗮u𝘁i𝙨m 𓏲ּ 　　 h𝗲 h𝗲r﹒  
 
